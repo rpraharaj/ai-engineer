@@ -1,5 +1,10 @@
 # ai-engineer: Portable Skills for AI Coding Agents
 
+Choose this pack when you want a standalone skill for an individual task such as debugging a failure, testing a change, or reviewing a pull request. For repository-wide setup, templates, and delivery workflows, see [AI SDLC](https://github.com/rpraharaj/ai-sdlc).
+
+See the [recorded evaluation](tests/evaluation-results/2026-10-28/README.md) for scenarios, command traces, and before-and-after checks.
+
+
 **33 reusable agent skills for software engineering: understand a codebase, plan a change, implement it, test it, review it, and ship it.**
 
 ai-engineer is an open-source collection of `SKILL.md` workflows for AI coding agents. Each skill gives an agent a specific job, a procedure to follow, boundaries to respect, and evidence to provide before calling the work complete. Use the pack across languages and repositories with an agent that supports loading skill folders.
